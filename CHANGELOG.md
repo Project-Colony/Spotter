@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.4](https://github.com/Project-Colony/Spotter/compare/v0.4.3...v0.4.4) (2026-12-18)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group across 1 directory with 42 updates ([#51](https://github.com/Project-Colony/Spotter/issues/51)) ([cda239c](https://github.com/Project-Colony/Spotter/commit/cda239c9af629c66b2c154afecd4a9145a4f7c10))
+
 ## [0.4.3](https://github.com/Project-Colony/Spotter/compare/v0.4.2...v0.4.3) (2026-12-04)
 
 
