@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.5](https://github.com/Project-Colony/Spotter/compare/v0.4.4...v0.4.5) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump moxcms from 0.8.1 to 0.8.2 ([#54](https://github.com/Project-Colony/Spotter/issues/54)) ([2c292ef](https://github.com/Project-Colony/Spotter/commit/2c292efb631d5eec9f0db99ef05495605231de1c))
+* **deps:** bump the cargo-minor group with 19 updates ([#53](https://github.com/Project-Colony/Spotter/issues/53)) ([c234d98](https://github.com/Project-Colony/Spotter/commit/c234d98e6166380164bf3ca7c246ce545f867e20))
+
 ## [0.4.4](https://github.com/Project-Colony/Spotter/compare/v0.4.3...v0.4.4) (2026-12-18)
 
 
