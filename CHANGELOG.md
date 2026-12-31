@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.6](https://github.com/Project-Colony/Spotter/compare/v0.4.5...v0.4.6) (2026-12-31)
+
+
+### Fixes
+
+* compare with the calendar month before ([#59](https://github.com/Project-Colony/Spotter/issues/59)) ([186f1da](https://github.com/Project-Colony/Spotter/commit/186f1daee4674a9c7ef84008409640abb98f2d53))
+* **deps:** bump rusqlite from 0.43.0 to 0.44.0 ([#56](https://github.com/Project-Colony/Spotter/issues/56)) ([83c1d7b](https://github.com/Project-Colony/Spotter/commit/83c1d7bd521fc9ea872bab275c04f3547fe245ec))
+* **deps:** update the dependencies ([#61](https://github.com/Project-Colony/Spotter/issues/61)) ([429db70](https://github.com/Project-Colony/Spotter/commit/429db7057a488ecd61c7ed9c897438699417fbc5))
+* **deps:** update zbus and zvariant for three security advisories ([#58](https://github.com/Project-Colony/Spotter/issues/58)) ([4d05328](https://github.com/Project-Colony/Spotter/commit/4d05328bec5f37fc542cf3e7371ac999207c8395))
+
 ## [0.4.5](https://github.com/Project-Colony/Spotter/compare/v0.4.4...v0.4.5) (2026-12-25)
 
 
