@@ -323,12 +323,15 @@ fn most_played_games<'a>(app: &'a Spotter) -> Element<'a, Message> {
     section_card(t("stats_most_played"), rows)
 }
 
+/// The calendar month before the one `day` is in, as the dates start with it.
+fn month_before(day: chrono::NaiveDate) -> String {
+    (day - chrono::Months::new(1)).format("%Y-%m").to_string()
+}
+
 fn period_comparison<'a>(app: &'a Spotter) -> Element<'a, Message> {
     let now = chrono::Local::now();
     let this_month = now.format("%Y-%m").to_string();
-    let last_month = (now - chrono::Duration::days(30))
-        .format("%Y-%m")
-        .to_string();
+    let last_month = month_before(now.date_naive());
 
     // This month's playtime from history
     let this_month_playtime: u32 = app
@@ -443,4 +446,24 @@ fn label_width() -> f32 {
 /// The width of a bar's count or time.
 fn count_width() -> f32 {
     colony_ui::sz(90)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::month_before;
+
+    /// Regression: "last month" was 30 days ago. On the 31st that is still this
+    /// month, and on 1 March it is January.
+    #[test]
+    fn last_month_is_the_calendar_month_before() {
+        for (year, month, day, before) in [
+            (2026, 12, 31, "2026-11"),
+            (2027, 1, 1, "2026-12"),
+            (2027, 3, 1, "2027-02"),
+            (2027, 3, 31, "2027-02"),
+        ] {
+            let day = chrono::NaiveDate::from_ymd_opt(year, month, day).unwrap();
+            assert_eq!(month_before(day), before, "{day}");
+        }
+    }
 }
