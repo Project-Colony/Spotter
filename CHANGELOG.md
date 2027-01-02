@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.7](https://github.com/Project-Colony/Spotter/compare/v0.4.6...v0.4.7) (2027-01-02)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#64](https://github.com/Project-Colony/Spotter/issues/64)) ([ecd1c90](https://github.com/Project-Colony/Spotter/commit/ecd1c90affaedcaf194c58746ff7fc951de76b45))
+* **deps:** bump the cargo-minor group across 1 directory with 17 updates ([#69](https://github.com/Project-Colony/Spotter/issues/69)) ([39347fa](https://github.com/Project-Colony/Spotter/commit/39347faca51c31178d78e493b71e2de7bfa5a4c6))
+* **deps:** bump zbus from 5.19.2 to 5.19.3 ([#66](https://github.com/Project-Colony/Spotter/issues/66)) ([ee5089b](https://github.com/Project-Colony/Spotter/commit/ee5089ba96029488249bc60e3f10f1480308120b))
+
 ## [0.4.6](https://github.com/Project-Colony/Spotter/compare/v0.4.5...v0.4.6) (2026-12-31)
 
 
